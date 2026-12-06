@@ -594,6 +594,8 @@ const dictionaries = {
     "Mint": "Mint",
     "Lavender": "Lavendel",
     "Dracula": "Dracula",
+    "Kiosk": "Kiosk",
+    "Atelier": "Atelier",
     "Breathe along for 3 minutes.": "3 Minuten mitatmen.",
     "Light or dark": "Hell oder dunkel",
     "How should SMKFREE look?": "Wie soll SMKFREE aussehen?",

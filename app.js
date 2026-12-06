@@ -1090,7 +1090,7 @@ function applyAppearance(value = readAppearance()) {
   if (appReady) applyCustomThemeVars(customColorInput.value);
 }
 
-// ----------------------------------------------------------------- app theme (Standard, Mint, Lavender)
+// ----------------------------------------------------------------- app theme (Standard, Mint, Lavender, Dracula, Paper, Kiosk, Atelier)
 const UI_THEME_KEY = "smkfree-ui-theme";
 // Each design brings a matching receipt (ink color and paper). Choosing a design applies it;
 // "Customize receipt" can change it afterwards.
@@ -1099,6 +1099,9 @@ const UI_THEMES = [
   { id: "mint", label: "Mint", receipt: { color: "#6d5bd0", paper: "auto" } },
   { id: "lavender", label: "Lavender", receipt: { color: "#4b50c8", paper: "auto" } },
   { id: "dracula", label: "Dracula", receipt: { color: "#7c3aed", paper: "night" } },
+  { id: "papier", label: "Paper", receipt: { color: "#0a0a0a", paper: "auto" } },
+  { id: "kiosk", label: "Kiosk", receipt: { color: "#111111", paper: "auto" } },
+  { id: "atelier", label: "Atelier", receipt: { color: "#0a1eaa", paper: "auto" } },
 ];
 
 /** Gives the receipt the look that belongs to a design. */

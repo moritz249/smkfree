@@ -37,11 +37,11 @@
         var appearance = localStorage.getItem("smkfree-appearance");
         if (appearance === "light" || appearance === "dark") document.documentElement.dataset.appearance = appearance;
         var uiTheme = localStorage.getItem("smkfree-ui-theme");
-        if (uiTheme === "mint" || uiTheme === "lavender" || uiTheme === "dracula") document.documentElement.dataset.uiTheme = uiTheme;
+        if (["mint", "lavender", "dracula", "papier", "kiosk", "atelier"].indexOf(uiTheme) >= 0) document.documentElement.dataset.uiTheme = uiTheme;
       } catch (e) { /* storage blocked: follow the system */ }
     </script>
     <link rel="stylesheet" href="styles.css?v=20261123-20">
-    <link rel="stylesheet" href="ios.css?v=20261127-38">
+    <link rel="stylesheet" href="ios.css?v=20261206-39">
     <script src="assets/html2canvas.min.js" defer></script>
   </head>
   <body>
@@ -263,6 +263,9 @@
               <button type="button" class="theme-option" role="radio" data-ui-theme-option="mint"><span class="theme-option__preview" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n>Mint</span></button>
               <button type="button" class="theme-option" role="radio" data-ui-theme-option="lavender"><span class="theme-option__preview" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n>Lavender</span></button>
               <button type="button" class="theme-option" role="radio" data-ui-theme-option="dracula"><span class="theme-option__preview" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n>Dracula</span></button>
+              <button type="button" class="theme-option" role="radio" data-ui-theme-option="papier"><span class="theme-option__preview" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n>Paper</span></button>
+              <button type="button" class="theme-option" role="radio" data-ui-theme-option="kiosk"><span class="theme-option__preview" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n>Kiosk</span></button>
+              <button type="button" class="theme-option" role="radio" data-ui-theme-option="atelier"><span class="theme-option__preview" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n>Atelier</span></button>
             </div>
           </section>
 
@@ -794,6 +797,9 @@
         <button type="button" class="theme-option" role="radio" data-ui-theme-option="mint"><span class="theme-option__preview" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n>Mint</span></button>
         <button type="button" class="theme-option" role="radio" data-ui-theme-option="lavender"><span class="theme-option__preview" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n>Lavender</span></button>
         <button type="button" class="theme-option" role="radio" data-ui-theme-option="dracula"><span class="theme-option__preview" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n>Dracula</span></button>
+        <button type="button" class="theme-option" role="radio" data-ui-theme-option="papier"><span class="theme-option__preview" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n>Paper</span></button>
+        <button type="button" class="theme-option" role="radio" data-ui-theme-option="kiosk"><span class="theme-option__preview" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n>Kiosk</span></button>
+        <button type="button" class="theme-option" role="radio" data-ui-theme-option="atelier"><span class="theme-option__preview" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n>Atelier</span></button>
       </div>
       <div class="sheet__actions">
         <button type="button" class="primary-button" id="themeClose" data-i18n>Done</button>
@@ -917,6 +923,6 @@
 
 
 
-<script type="module" src="app.js?v=20261127-40"></script>
+<script type="module" src="app.js?v=20261206-41"></script>
   </body>
 </html>

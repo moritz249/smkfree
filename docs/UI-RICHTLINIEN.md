@@ -39,7 +39,7 @@ Seitenrand ist immer **16 px**. Karten haben innen **14–16 px**.
 
 ## 4. Schrift
 
-Systemschrift (auf dem iPhone SF Pro) überall. Ausnahme: das Logo „smkfree“ und die Bon-Schrift, die der Nutzer wählt.
+Systemschrift (auf dem iPhone SF Pro) überall. Ausnahmen: das Logo „smkfree“, die Bon-Schrift, die der Nutzer wählt, und die Designs aus Mono (Papier: Space Grotesk, Kiosk: Instrument Serif für Überschriften, Atelier: Fraunces für Überschriften; Dateien in `assets/fonts`, OFL).
 
 | Rolle | Größe | Gewicht |
 |---|---|---|
@@ -62,7 +62,7 @@ Zahlen mit Einheit: **Zahl groß, Einheit klein** („104 Tage“, „665,99 €
   - Erreicht/erledigt: Grün `--ios-green`
   - Löschen/Gefahr: Rot `--ios-red`
 - **Kontrast:** Text mindestens 4,5 : 1. Auf hellen Akzentflächen dunkle Schrift.
-- **Designs der App:** Standard, Mint (Graublau #96b1bd), Lavendel, Dracula (dunkel: Dracula Classic, hell: Alucard). Neue Designs definieren nur die Variablen, hell und dunkel.
+- **Designs der App:** Standard, Mint (Graublau #96b1bd), Lavendel, Dracula (dunkel: Dracula Classic, hell: Alucard), dazu aus Mono: Papier (schwarz auf Papier, harte Schatten, Körnung; hell und dunkel), Kiosk (grauer Desktop, nur der nächste Schritt grün; hell und dunkel), Atelier (Ultramarin mit Raster, weiße Karten; immer gleich). Neue Designs definieren die Variablen, hell und dunkel; der Bon bleibt davon unberührt.
 - **Der Bon ist getrennt vom App-Design:** eigene Farbe, eigener Hintergrund, eigene Schrift, Sticker (Noto Emoji).
 
 ## 6. Bausteine

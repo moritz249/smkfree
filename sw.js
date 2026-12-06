@@ -1,5 +1,5 @@
 // Bump on every release: a changed sw.js is how phones learn that a new version exists.
-const CACHE = "smkfree-v120";
+const CACHE = "smkfree-v121";
 const ASSETS = [
   "./",
   "./index.html",
@@ -19,6 +19,9 @@ const ASSETS = [
   "./assets/icon-512.png",
   "./assets/html2canvas.min.js",
   "./assets/qr-code.svg",
+  "./assets/fonts/space-grotesk.woff2",
+  "./assets/fonts/instrument-serif.woff2",
+  "./assets/fonts/fraunces.woff2",
   "./assets/stickers/emoji_u1f331.svg",
   "./assets/stickers/emoji_u1f4aa.svg",
   "./assets/stickers/emoji_u2b50.svg",

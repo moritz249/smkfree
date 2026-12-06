@@ -3944,3 +3944,354 @@ html:not([lang="de"]) .legal-shell [lang="de"] {
   font-size: 0.8125rem;
   font-variant-numeric: tabular-nums;
 }
+
+/* ===================================================================== */
+/* Designs from Mono: Papier, Kiosk, Atelier.                            */
+/* Papier: Space Grotesk, black on paper, 1.5px outline, hard shadow,    */
+/*   fine grain; light and dark.                                         */
+/* Kiosk: grey desktop, Instrument Serif headings, grey filled keys,     */
+/*   only the next step is colored (bright green); light and dark.       */
+/* Atelier: ultramarine with a grid, white cards like speech bubbles,    */
+/*   Fraunces headings, mint accent; one look for light and dark.        */
+/* Fonts: assets/fonts (SIL OFL 1.1, see LICENSE.md there). The weight   */
+/* range stops browsers from faking bold on single-weight files.         */
+/* ===================================================================== */
+@font-face { font-family: "Space Grotesk"; src: url(assets/fonts/space-grotesk.woff2) format("woff2"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url(assets/fonts/instrument-serif.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url(assets/fonts/fraunces.woff2) format("woff2"); font-weight: 300 800; font-display: swap; }
+
+/* ---- Papier (light) ---- */
+:root[data-ui-theme="papier"] {
+  --ios-font: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --ios-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --ios-bg: #fafaf9;
+  --ios-card: #ffffff;
+  --ios-card-2: #f2f2f0;
+  --ios-fill: rgba(10, 10, 10, 0.07);
+  --ios-fill-2: rgba(10, 10, 10, 0.13);
+  --ios-label: #0a0a0a;
+  --ios-secondary: #6b6b6b;
+  --ios-tertiary: rgba(10, 10, 10, 0.32);
+  --ios-separator: #e5e5e5;
+  --ios-blue: #0a0a0a;
+  --ios-red: #b42318;
+  --ios-glass: rgba(255, 255, 255, 0.92);
+  --ios-glass-border: #0a0a0a;
+  --ios-shadow: 4px 4px 0 #0a0a0a;
+  --action: #0a0a0a;
+  --action-pressed: #2b2b2b;
+  --action-soft: rgba(10, 10, 10, 0.08);
+  --action-ink: #fafaf9;
+  --pop: #0a0a0a;
+  --pop-ink: #fafaf9;
+  --papier-outline: #0a0a0a;
+  --papier-hard: #0a0a0a;
+  --papier-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .2 -.06'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --radius-card: 4px;
+  --radius-tile: 4px;
+  --radius-button: 6px;
+  --radius-sheet: 8px;
+}
+
+/* ---- Papier (dark) ---- */
+@media (prefers-color-scheme: dark) {
+  :root[data-ui-theme="papier"]:not([data-appearance="light"]) {
+    --ios-bg: #0a0a0a;
+    --ios-card: #141414;
+    --ios-card-2: #1f1f1f;
+    --ios-fill: rgba(250, 250, 249, 0.08);
+    --ios-fill-2: rgba(250, 250, 249, 0.14);
+    --ios-label: #fafaf9;
+    --ios-secondary: #a1a1a1;
+    --ios-tertiary: rgba(250, 250, 249, 0.32);
+    --ios-separator: #262626;
+    --ios-blue: #fafaf9;
+    --ios-red: #f97066;
+    --ios-glass: rgba(20, 20, 20, 0.92);
+    --ios-glass-border: #3a3a3a;
+    --ios-shadow: 4px 4px 0 #000000;
+    --action: #fafaf9;
+    --action-pressed: #d4d4d4;
+    --action-soft: rgba(250, 250, 249, 0.1);
+    --action-ink: #0a0a0a;
+    --pop: #fafaf9;
+    --pop-ink: #0a0a0a;
+    --papier-outline: #3a3a3a;
+    --papier-hard: #000000;
+    --papier-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .18 -.06'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+:root[data-ui-theme="papier"][data-appearance="dark"] {
+  --ios-bg: #0a0a0a;
+  --ios-card: #141414;
+  --ios-card-2: #1f1f1f;
+  --ios-fill: rgba(250, 250, 249, 0.08);
+  --ios-fill-2: rgba(250, 250, 249, 0.14);
+  --ios-label: #fafaf9;
+  --ios-secondary: #a1a1a1;
+  --ios-tertiary: rgba(250, 250, 249, 0.32);
+  --ios-separator: #262626;
+  --ios-blue: #fafaf9;
+  --ios-red: #f97066;
+  --ios-glass: rgba(20, 20, 20, 0.92);
+  --ios-glass-border: #3a3a3a;
+  --ios-shadow: 4px 4px 0 #000000;
+  --action: #fafaf9;
+  --action-pressed: #d4d4d4;
+  --action-soft: rgba(250, 250, 249, 0.1);
+  --action-ink: #0a0a0a;
+  --pop: #fafaf9;
+  --pop-ink: #0a0a0a;
+  --papier-outline: #3a3a3a;
+  --papier-hard: #000000;
+  --papier-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .18 -.06'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Grain fixed to the screen, so bars with the page color line up with it. */
+:root[data-ui-theme="papier"] :is(body, .wizard__actions) {
+  background-image: var(--papier-grain);
+  background-attachment: fixed;
+}
+
+:root[data-ui-theme="papier"] :is(.tab-page, .sheet, .wizard) :is(input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]), select, textarea) {
+  border: 1.5px solid var(--papier-outline);
+}
+
+/* Windows of the retro desktop: outline and a hard shadow. */
+:root[data-ui-theme="papier"] :is(.stat-card, .body-card, .checkin-row, .chart-card, .ios-tile, .mode-card, .toggle-field, .intro-points),
+:root[data-ui-theme="papier"] :is(.tab-page, .sheet) :is(.health-summary, .help-card, .menu-list, .diary-list, .summary-list, .plan-list, .sos-plan) {
+  border: 1.5px solid var(--papier-outline);
+  box-shadow: 4px 4px 0 var(--papier-hard);
+}
+
+:root[data-ui-theme="papier"] .sheet {
+  border: 1.5px solid var(--papier-outline);
+  border-bottom: 0;
+}
+
+:root[data-ui-theme="papier"] .tab-bar__pill {
+  border: 1.5px solid var(--papier-outline);
+  border-radius: 8px;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+:root[data-ui-theme="papier"] .tab-button {
+  border-radius: 6px;
+}
+
+:root[data-ui-theme="papier"] .tab-bar .tab-button--action {
+  border: 1.5px solid var(--papier-outline);
+  box-shadow: 4px 4px 0 var(--papier-hard);
+}
+
+:root[data-ui-theme="papier"] .ios-large-title {
+  letter-spacing: -0.035em;
+}
+
+.theme-option[data-ui-theme-option="papier"] { --preview-bg: #fafaf9; --preview-key: #e5e5e5; --preview-accent: #0a0a0a; --preview-pop: #0a0a0a; }
+
+/* ---- Kiosk (light) ---- */
+:root[data-ui-theme="kiosk"] {
+  --ios-display: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --ios-bg: #f1f1f1;
+  --ios-card: #f7f7f7;
+  --ios-card-2: #ffffff;
+  --ios-fill: #e3e3e3;
+  --ios-fill-2: #d4d4d4;
+  --ios-label: #111111;
+  --ios-secondary: #5e5e5e;
+  --ios-tertiary: rgba(17, 17, 17, 0.32);
+  --ios-separator: #d9d9d9;
+  --ios-blue: #111111;
+  --ios-red: #c8321e;
+  --ios-glass: rgba(247, 247, 247, 0.92);
+  --ios-glass-border: #cfcfcf;
+  --ios-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  --action: #111111;
+  --action-pressed: #333333;
+  --action-soft: rgba(17, 17, 17, 0.08);
+  --action-ink: #f7f7f7;
+  --pop: #55f23e;
+  --pop-ink: #111111;
+  --kiosk-outline: #cfcfcf;
+  --radius-card: 6px;
+  --radius-tile: 6px;
+  --radius-button: 6px;
+  --radius-sheet: 10px;
+}
+
+/* ---- Kiosk (dark) ---- */
+@media (prefers-color-scheme: dark) {
+  :root[data-ui-theme="kiosk"]:not([data-appearance="light"]) {
+    --ios-bg: #161616;
+    --ios-card: #1e1e1e;
+    --ios-card-2: #262626;
+    --ios-fill: #2c2c2c;
+    --ios-fill-2: #373737;
+    --ios-label: #f1f1f1;
+    --ios-secondary: #a3a3a3;
+    --ios-tertiary: rgba(241, 241, 241, 0.32);
+    --ios-separator: #2e2e2e;
+    --ios-blue: #f1f1f1;
+    --ios-red: #ff6b57;
+    --ios-glass: rgba(30, 30, 30, 0.92);
+    --ios-glass-border: #3a3a3a;
+    --ios-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    --action: #f1f1f1;
+    --action-pressed: #d4d4d4;
+    --action-soft: rgba(241, 241, 241, 0.1);
+    --action-ink: #111111;
+    --kiosk-outline: #333333;
+  }
+}
+
+:root[data-ui-theme="kiosk"][data-appearance="dark"] {
+  --ios-bg: #161616;
+  --ios-card: #1e1e1e;
+  --ios-card-2: #262626;
+  --ios-fill: #2c2c2c;
+  --ios-fill-2: #373737;
+  --ios-label: #f1f1f1;
+  --ios-secondary: #a3a3a3;
+  --ios-tertiary: rgba(241, 241, 241, 0.32);
+  --ios-separator: #2e2e2e;
+  --ios-blue: #f1f1f1;
+  --ios-red: #ff6b57;
+  --ios-glass: rgba(30, 30, 30, 0.92);
+  --ios-glass-border: #3a3a3a;
+  --ios-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+  --action: #f1f1f1;
+  --action-pressed: #d4d4d4;
+  --action-soft: rgba(241, 241, 241, 0.1);
+  --action-ink: #111111;
+  --kiosk-outline: #333333;
+}
+
+:root[data-ui-theme="kiosk"] :is(.stat-card, .body-card, .checkin-row, .chart-card, .ios-tile, .mode-card, .toggle-field, .intro-points),
+:root[data-ui-theme="kiosk"] :is(.tab-page, .sheet) :is(.health-summary, .help-card, .menu-list, .diary-list, .summary-list, .plan-list, .sos-plan) {
+  border: 1px solid var(--kiosk-outline);
+}
+
+/* Only the next step is colored: the main button and the + key. */
+:root[data-ui-theme="kiosk"] .primary-button:not(.danger-button) {
+  background: var(--pop);
+  color: var(--pop-ink);
+}
+
+/* Instrument Serif has one weight and a small x-height: a size up, regular instead of fake bold. */
+:root[data-ui-theme="kiosk"] .ios-large-title,
+:root[data-ui-theme="kiosk"] .sheet h2 {
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+:root[data-ui-theme="kiosk"] .ios-large-title {
+  font-size: 2.6rem;
+}
+
+:root[data-ui-theme="kiosk"] .sheet h2 {
+  font-size: 2rem;
+}
+
+:root[data-ui-theme="kiosk"] .tab-bar__pill {
+  border-radius: 10px;
+}
+
+:root[data-ui-theme="kiosk"] .tab-button {
+  border-radius: 6px;
+}
+
+.theme-option[data-ui-theme-option="kiosk"] { --preview-bg: #f1f1f1; --preview-key: #e3e3e3; --preview-accent: #111111; --preview-pop: #55f23e; }
+
+/* ---- Atelier (same in light and dark) ---- */
+:root[data-ui-theme="atelier"],
+:root[data-ui-theme="atelier"]:not([data-appearance="light"]) {
+  color-scheme: light;
+  --ios-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --ios-bg: #0a1eaa;
+  --ios-card: #ffffff;
+  --ios-card-2: #f1f3ff;
+  --ios-fill: rgba(255, 255, 255, 0.14);
+  --ios-fill-2: rgba(255, 255, 255, 0.24);
+  --ios-label: #ffffff;
+  --ios-secondary: rgba(255, 255, 255, 0.8);
+  --ios-tertiary: rgba(255, 255, 255, 0.45);
+  --ios-separator: rgba(255, 255, 255, 0.25);
+  --ios-blue: #5ff48f;
+  --ios-red: #ffd0c2;
+  --ios-green: #5ff48f;
+  --ios-glass: #ffffff;
+  --ios-glass-border: transparent;
+  --ios-shadow: 0 18px 50px rgba(0, 8, 80, 0.35);
+  --action: #5ff48f;
+  --action-pressed: #3fd873;
+  --action-soft: rgba(95, 244, 143, 0.18);
+  --action-ink: #0a1240;
+  --pop: #5ff48f;
+  --pop-ink: #0a1240;
+  --radius-card: 22px;
+  --radius-tile: 22px;
+  --radius-button: 14px;
+  --radius-sheet: 28px;
+}
+
+:root[data-ui-theme="atelier"] :is(body, .wizard__actions) {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.13) 1px, transparent 1px) 0 0 / 56px 56px,
+    linear-gradient(90deg, rgba(255, 255, 255, 0.13) 1px, transparent 1px) 0 0 / 56px 56px,
+    #0a1eaa;
+  background-attachment: fixed;
+}
+
+/* Inside the white bubbles the colors flip: navy text, ultramarine accent. */
+:root[data-ui-theme="atelier"] :is(.stat-card, .body-card, .checkin-row, .chart-card, .ios-tile, .mode-card, .toggle-field, .intro-points, .receipt-hint, .sheet, .tab-bar__pill, .update-banner, .head-action),
+:root[data-ui-theme="atelier"] :is(.tab-page, .sheet) :is(.health-summary, .help-card, .menu-list, .diary-list, .summary-list, .plan-list, .sos-plan),
+:root[data-ui-theme="atelier"] .wizard :is(input, select) {
+  --ios-label: #0a1240;
+  --ios-secondary: #4b5488;
+  --ios-tertiary: rgba(10, 18, 64, 0.35);
+  --ios-separator: rgba(10, 30, 170, 0.14);
+  --ios-fill: #f1f3ff;
+  --ios-fill-2: #e2e6ff;
+  --ios-red: #c8321e;
+  --ios-green: #1f8a4c;
+  --ios-blue: #0a1eaa;
+  --action: #0a1eaa;
+  --action-pressed: #08178a;
+  --action-soft: rgba(10, 30, 170, 0.1);
+  --action-ink: #ffffff;
+  --gauge: #0a1eaa;
+  color: var(--ios-label);
+}
+
+:root[data-ui-theme="atelier"] .sheet {
+  box-shadow: 0 -18px 50px rgba(0, 8, 80, 0.35);
+}
+
+:root[data-ui-theme="atelier"] .tab-bar__pill {
+  border-radius: 28px;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+:root[data-ui-theme="atelier"] .ios-large-title {
+  letter-spacing: -0.03em;
+}
+
+.theme-option[data-ui-theme-option="atelier"] { --preview-bg: #0a1eaa; --preview-key: #ffffff; --preview-accent: #5ff48f; --preview-pop: #5ff48f; }
+
+/* The receipt keeps its own look: no theme fonts or corners inside it. */
+:root:is([data-ui-theme="papier"], [data-ui-theme="kiosk"], [data-ui-theme="atelier"]) .receipt {
+  --ios-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --ios-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --ios-rounded: var(--ios-display);
+  --mono: var(--ios-font);
+  --radius-card: 12px;
+}
+
+/* The logo is the brand: same font in every design. */
+:root:is([data-ui-theme="papier"], [data-ui-theme="kiosk"], [data-ui-theme="atelier"]) .intro-logo {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
